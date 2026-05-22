@@ -1,0 +1,92 @@
+/* 기본 스타일 초기화 및 배경 설정 */
+body {
+  background-color: #FAFAF7;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* 가로 스크롤 방지 */
+}
+
+/* 네비게이션 바 전체 레이아웃 */
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+/* 로고 타이틀 */
+.AirHeart {
+  font-size: 48px;
+  margin: 0;
+  cursor: pointer;
+}
+
+/* 네비게이션 메뉴 링크 그룹 */
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin: 0 0 0 40px;
+  padding: 0;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 18px;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #000;
+}
+
+/* --- 드롭다운 메뉴 --- */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 120px;
+  background-color: #FAFAF7;
+  border: 1px solid #ddd;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  padding: 10px 0;
+  margin: 0;
+  list-style: none;
+  z-index: 10;
+  
+  /* 초기에 숨김 처리 및 애니메이션 준비 */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px); /* 스르륵 효과 */
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 8px 16px;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.dropdown-menu li a:hover {
+  background-color: #f0f0f0;
+}
+
+/* 마우스 갖다 대면 아래로 스르륵 */
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0); /* 귀환 */
+}
+
+/* 구분선 */
+.nav-divider {
+  margin: 0;
+  border: 0;
+  border-top: 1px solid black;
+}
